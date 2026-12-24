@@ -1,0 +1,6 @@
+name = "warehouse-proofs"
+version = "0.1.0"
+defaultTargets = ["WarehouseProofs"]
+
+[[lean_lib]]
+name = "WarehouseProofs"
